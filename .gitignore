@@ -209,3 +209,8 @@ __marimo__/
 # Raw data files — too large for GitHub
 data/raw/avall/
 data/raw/PRE1982/
+
+# Processed data files - too large for GitHub
+data/processed/*.csv
+data/processed/
+data/raw/
